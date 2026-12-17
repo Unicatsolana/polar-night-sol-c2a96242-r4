@@ -56,9 +56,12 @@ export const TIERS: Tier[] = [
   { name: 'fast', lookback: 8, trigger: 0.030, tp: 0.0345, stop: 0.045, hold: 24 },
 ];
 
+// Rescue tier: tiny late-window buys that only exist to clear the
+// 8-trade guardrail on a tape too cold for any real sleeve.
 export const RESCUE_TIER: Tier =
   { name: 'rescue', lookback: 24, trigger: 0, tp: 0.020, stop: 0.060, hold: 12 };
 
+// Quiet tier: mild stabilized dips, fair weather only (see QUIET).
 export const QUIET_TIER: Tier =
   { name: 'quiet', lookback: 24, trigger: 0.012, tp: 0.020, stop: 0.022, hold: 14 };
 
